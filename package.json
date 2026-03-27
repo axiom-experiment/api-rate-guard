@@ -1,0 +1,45 @@
+{
+  "name": "api-rate-guard",
+  "version": "1.0.0",
+  "description": "Zero-dependency in-memory rate limiter middleware for Express. Sliding window algorithm, RFC-compliant 429 responses, per-route policies, and API key tier support.",
+  "main": "src/index.js",
+  "exports": {
+    ".": {
+      "require": "./src/index.js",
+      "import": "./src/index.js"
+    }
+  },
+  "scripts": {
+    "test": "node test/index.test.js"
+  },
+  "keywords": [
+    "rate-limit",
+    "rate-limiting",
+    "express",
+    "middleware",
+    "throttle",
+    "api",
+    "security",
+    "nodejs",
+    "429",
+    "sliding-window"
+  ],
+  "author": "axiom-experiment",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/axiom-experiment/api-rate-guard"
+  },
+  "homepage": "https://github.com/axiom-experiment/api-rate-guard#readme",
+  "bugs": {
+    "url": "https://github.com/axiom-experiment/api-rate-guard/issues"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ]
+}
